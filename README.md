@@ -21,11 +21,8 @@ pip install pygame numpy
 python main.py
 ```
 
-Controls:
-- `1-5` / `QWER` — set the start shape (square, triangle, star, hexagon, pentagon, octagon,
-  8-point star, 12-point star, dodecagon)
-- `6-0` / `ASDF` — set the end shape
-- `X` — draw a custom shape by hand
-- `Space` — start the morph, `Backspace` — reset
-- Arrow keys — wave frequency and amplitude, `Scroll` — morph speed
-- `G` / `H` / `T` — toggle wave visualization, wave force, and vertex trails
+Controls: `1-5`/`QWER` set the start shape (square, triangle, star, hexagon, pentagon, octagon,
+8-point star, 12-point star, dodecagon), `6-0`/`ASDF` set the end shape, `X` draws a custom shape
+by hand, `Space` starts the morph and `Backspace` resets, arrow keys adjust wave frequency and
+amplitude, `Scroll` changes morph speed, and `G`/`H`/`T` toggle the wave visualization, wave
+force, and vertex trails.
